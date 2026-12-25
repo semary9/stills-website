@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/01c2t289zb-8-.js"
+6:"/_next/static/chunks/2t5ceq16442hq.js"
+7:I[42724,["$2","$5","$6"],"default"]
+8:I[22016,["$2","$5","$6"],""]
+c:"/_next/static/chunks/0osygrzlh_81o.js"
+d:I[38058,["$2","$c","$6"],"default"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/1pdq_k6w68v9h.css","style"]
+:HL["/_next/static/media/BodoniModa-s.p.3xehn9bxakuo0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Manrope-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"id":"send"}],[["$","script","script-0",{"src":"/_next/static/chunks/0osygrzlh_81o.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2t5ceq16442hq.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":"send","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","send",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1pdq_k6w68v9h.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"m8EDaa_variable _hudJa_variable FxuQpG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js')"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L7",null,{}],["$","main",null,{"id":"main","className":"page","children":[["$","header",null,{"children":[["$","h1",null,{"children":"This frame is missing."}],["$","p",null,{"children":"The page you asked for is not here. The rest of the wedding is."}]]}],["$","$L8",null,{"className":"button","href":"/","children":"Go to the start"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1pdq_k6w68v9h.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"P3UvoRg4mhjywX5_g_c4K"}
+a:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F6F2E9"}]]
+10:null
+16:[["$","title","0",{"children":"Send a wedding | STILLS"}],["$","meta","1",{"name":"description","content":"We select, colour and retouch your weddings in your style. You get an edited Lightroom catalogue, ready to deliver."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"STILLS. Wedding post-production for photographers and studios"}],["$","meta","4",{"property":"og:description","content":"We select, colour and retouch your weddings in your style. You get an edited Lightroom catalogue, ready to deliver."}],["$","meta","5",{"property":"og:image","content":"https://stills.notionmktg.ae/share.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"STILLS. Wedding post-production for photographers and studios"}],["$","meta","9",{"name":"twitter:description","content":"We select, colour and retouch your weddings in your style. You get an edited Lightroom catalogue, ready to deliver."}],["$","meta","10",{"name":"twitter:image","content":"https://stills.notionmktg.ae/share.jpg"}]]

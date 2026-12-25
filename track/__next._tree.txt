@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/1pdq_k6w68v9h.css","style"]
+:HL["/_next/static/media/BodoniModa-s.p.3xehn9bxakuo0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Manrope-s.p.3mbsihvb8fg7z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"track","h":96,"c":"$Q2"}]]
+0:{"b":"P3UvoRg4mhjywX5_g_c4K","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

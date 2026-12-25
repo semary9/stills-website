@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2vbzrys8my_i_.js"
+6:"/_next/static/chunks/0f4g1smkmz-9h.js"
+7:"/_next/static/chunks/2t5ceq16442hq.js"
+8:I[42724,["$2","$5","$6","$7"],"default"]
+9:I[22016,["$2","$5","$6","$7"],""]
+d:I[47993,["$2","$5","$6","$7"],"default"]
+e:I[48055,["$2","$5","$6","$7"],"default"]
+f:I[52600,["$2","$5","$6","$7"],"default"]
+10:I[12156,["$2","$5","$6","$7"],"default"]
+11:I[1976,["$2","$5","$6","$7"],"default"]
+13:I[97367,["$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+:HL["/_next/static/chunks/1pdq_k6w68v9h.css","style"]
+b:X
+12:[["$","source",null,{"type":"image/avif","srcSet":"/photos/closing-480.avif 480w, /photos/closing-960.avif 960w, /photos/closing-1600.avif 1600w, /photos/closing-2400.avif 2400w","sizes":"100vw"}],["$","source",null,{"type":"image/webp","srcSet":"/photos/closing-480.webp 480w, /photos/closing-960.webp 960w, /photos/closing-1600.webp 1600w, /photos/closing-2400.webp 2400w","sizes":"100vw"}],["$","img",null,{"src":"/photos/closing-960.webp","alt":"The bride's father holds her in the empty courtyard while the groom stands beside them","width":2400,"height":1355,"loading":"lazy","decoding":"async","draggable":false,"style":{"objectPosition":"82% 50%"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","link",null,{"rel":"preload","as":"image","type":"image/avif","imageSrcSet":"/photos/a-044-480.avif 480w, /photos/a-044-960.avif 960w, /photos/a-044-1600.avif 1600w, /photos/a-044-2400.avif 2400w","imageSizes":"(max-width: 760px) 170vw, 100vw","fetchPriority":"high"}],["$","$L8",null,{"over":true}],["$","main",null,{"id":"main","children":[["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","section",null,{"className":"closing","data-closing":true,"children":[["$","picture",null,{"className":"ph","style":{"backgroundColor":"#b8a8a8"},"children":"$12"}],["$","div",null,{"className":"closing-text","children":[["$","h2",null,{"children":"We'll take it from the last shutter."}],["$","div",null,{"className":"actions","children":[["$","$L9",null,{"className":"button","href":"/send","children":"Send a wedding"}],["$","$L9",null,{"className":"link","href":"/studio-enquiry","children":"Ask about a studio plan"}]]}]]}]]}]]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-row","children":[["$","nav",null,{"aria-label":"Footer","children":[["$","$L9","/contact",{"href":"/contact","children":"Contact"}],["$","$L9","/privacy",{"href":"/privacy","children":"Privacy"}],["$","$L9","/file-preparation",{"href":"/file-preparation","children":"Prepare your files"}],["$","$L9","/track",{"href":"/track","children":"Track a job"}]]}],["$","p",null,{"children":"Preview site. The wedding shown is fictional demo photography, and requests are not connected yet."}]]}],["$","p",null,{"className":"footer-mark","aria-hidden":"true","children":"STILLS"}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/2vbzrys8my_i_.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0f4g1smkmz-9h.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2t5ceq16442hq.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1pdq_k6w68v9h.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","className":"m8EDaa_variable _hudJa_variable FxuQpG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js')"}}]}],["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","$L8",null,{}],["$","main",null,{"id":"main","className":"page","children":[["$","header",null,{"children":[["$","h1",null,{"children":"This frame is missing."}],["$","p",null,{"children":"The page you asked for is not here. The rest of the wedding is."}]]}],["$","$L9",null,{"className":"button","href":"/","children":"Go to the start"}]]}]],[]]}]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F6F2E9"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"STILLS. Wedding post-production for photographers and studios"}],["$","meta","1",{"name":"description","content":"We select, colour and retouch your weddings in your style. You get an edited Lightroom catalogue, ready to deliver."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"STILLS. Wedding post-production for photographers and studios"}],["$","meta","4",{"property":"og:description","content":"We select, colour and retouch your weddings in your style. You get an edited Lightroom catalogue, ready to deliver."}],["$","meta","5",{"property":"og:image","content":"https://stills.notionmktg.ae/share.jpg"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"STILLS. Wedding post-production for photographers and studios"}],["$","meta","9",{"name":"twitter:description","content":"We select, colour and retouch your weddings in your style. You get an edited Lightroom catalogue, ready to deliver."}],["$","meta","10",{"name":"twitter:image","content":"https://stills.notionmktg.ae/share.jpg"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$b"}},"u":"$@1c","b":"P3UvoRg4mhjywX5_g_c4K"}
+15:null
+b:300
+1c:true
+b:C
+a:"$undefined"
+1b:"$undefined"
+16:"$undefined"
